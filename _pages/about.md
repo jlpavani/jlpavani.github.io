@@ -1,23 +1,21 @@
 ---
 permalink: /
-title: "About me"
 excerpt: "About me"
-author_profile: true
-redirect_from: 
+author_profile: false
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a Postdoctoral Research Fellow in the Computer, Electrical, and Mathematical Sciences and Engineering Division at King Abdullah University of Science and Technology ([KAUST](https://www.kaust.edu.sa/en/](https://cemse.kaust.edu.sa/ )), where I work with Professor [Paula Moraga](https://www.paulamoraga.com/) on developing innovative statistical methods and computational tools for geospatial data analysis and health surveillance. 
-
-Previously, I was a Postdoctoral Research Fellow at the University of Calgary, collaborating with Professors [Rob Deardon](https://robdeardon.github.io/) and [Alexandra Schmidt](https://alex-schmidt.research.mcgill.ca/) on modeling complex behavioral change in epidemic systems. I earned my PhD in Statistics in 2024 from the Pontificia Universidad Católica de Chile, under the supervision of Professors [Fernando Quintana](http://www.mat.uc.cl/~quintana/) and [Rosangela Loschi](https://www.est.ufmg.br/~loschi/).
-
-My research interests center on Bayesian inference, both parametric and nonparametric, with a particular focus on modeling and computational techniques for complex and correlated data. Much of my work is applied to infectious disease modeling and spatio-temporal disease mapping.
-
-**Research interests**: 
-- Bayesian inference; 
-- Biostatistics; 
-- Clustering; 
-- Computational statistics; 
-- Random partition models; 
-- Spatio-temporal models.
+<div class="home-intro">
+  <div class="home-intro__bio">
+    <h1>Jessica Pavani</h1>
+    <p class="home-intro__role">Postdoctoral Research Fellow · KAUST</p>
+    <p>I am a Postdoctoral Research Fellow in the Computer, Electrical, and Mathematical Sciences and Engineering Division at <a href="https://cemse.kaust.edu.sa/">KAUST</a>, where I work with Professor <a href="https://www.paulamoraga.com/">Paula Moraga</a> on statistical methods and computational tools for geospatial data analysis and health surveillance.</p>
+    <p>My research focuses on Bayesian inference and computational methods for complex, correlated data, with applications to infectious disease modeling and spatio-temporal disease mapping. I previously held a postdoctoral position at the University of Calgary and earned my PhD in Statistics from the Pontificia Universidad Católica de Chile in 2024.</p>
+    <p class="home-intro__links"><a href="/cv/">CV</a> · <a href="https://scholar.google.com/citations?user=981kGBAAAAAJ">Google Scholar</a> · <a href="https://orcid.org/0000-0001-9613-2400">ORCID</a> · <a href="mailto:jessica.pavani@kaust.edu.sa">Email</a></p>
+  </div>
+  <div class="home-intro__portrait">
+    <img src="/images/me2026.jpeg" alt="Portrait of Jessica Pavani">
+  </div>
+</div>
