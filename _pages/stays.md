@@ -2,7 +2,7 @@
 layout: archive
 title: "Experience"
 permalink: /stays/
-author_profile: false
+author_profile: true
 ---
 
 {% include base_path %}
