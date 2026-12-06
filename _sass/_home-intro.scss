@@ -61,6 +61,12 @@
   justify-content: center;
 }
 
+.home-intro__portrait {
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+}
+
 @media (max-width: 768px) {
   .home-intro {
     grid-template-columns: 1fr;
