@@ -9,7 +9,7 @@ author_profile: true
 
 ### **Positions**
 
-* Postdoctoral Research Fellow, King Abdullah University of Science and Technology (KAUST), Saudi Arabia
+* Postdoctoral Research Fellow, King Abdullah University of Science and Technology, Saudi Arabia
   * Supervisor: [Paula Moraga](https://www.paulamoraga.com/)
   * Start–end date: 11/08/2026-current
 
